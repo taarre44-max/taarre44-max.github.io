@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tarekegn Jiru, Computer Science student at Mattu University learning cybersecurity, networking and web development.">
+<title>Tarekegn Jiru | Cybersecurity Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#home">TJ<i>_</i></a>
+    <button id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul id="links">
+      <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<section id="home" class="wrap hero">
+  <div>
+    <h1>Tarekegn<br>Jiru</h1>
+    <p class="role"><span id="typed">Aspiring Cybersecurity Specialist</span><b class="caret"></b></p>
+    <p class="muted">Computer Science student at Mattu University, developing my skills in cybersecurity, networking, Linux and web development. I enjoy learning how technology works and helping make digital systems safer.</p>
+    <p class="actions"><a class="btn solid" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a></p>
+  </div>
+  <figure class="window">
+    <div class="bar"><i></i><i></i><i></i><span>tarekegn@mattu: ~</span></div>
+    <img src="profile.jpg" alt="Tarekegn Jiru working on a laptop" width="900" height="900">
+    <figcaption>$ status: open to collaboration and student projects</figcaption>
+  </figure>
+</section>
+
+<section id="about" class="wrap split">
+  <h2>About me</h2>
+  <div>
+    <p>I am a Computer Science student at Mattu University with an interest in technology, programming, computer networks and cybersecurity.</p>
+    <p>My goal is to grow into a cybersecurity professional. I am building my foundation through coursework, hands-on practice and personal projects, while improving my technical and problem-solving skills.</p>
+    <dl class="facts"><div><dt>University</dt><dd>Mattu University</dd></div><div><dt>Field</dt><dd>Computer Science</dd></div><div><dt>Focus</dt><dd>Cybersecurity and networking</dd></div><div><dt>Goal</dt><dd>Cybersecurity professional</dd></div></dl>
+    <p>I learn best by building. My projects let me practise web development, and I am studying how to protect the systems behind it. I aim to practise security testing only with permission and to report problems responsibly.</p>
+    <p class="tags"><span>Cybersecurity</span><span>Ethical hacking</span><span>Computer networking</span><span>Technology</span></p>
+  </div>
+</section>
+
+<section id="skills" class="wrap split">
+  <h2>What I’m learning</h2>
+  <div>
+    <div class="filters" role="group" aria-label="Filter skills">
+      <button data-f="all" aria-pressed="true">All</button><button data-f="sec" aria-pressed="false">Security and systems</button><button data-f="dev" aria-pressed="false">Development</button>
+    </div>
+    <ul class="skills">
+      <li data-c="sec"><h3>Cybersecurity</h3><p>Security concepts, digital risks and responsible practice.</p></li>
+      <li data-c="sec"><h3>Networking</h3><p>Architecture, protocols and how computers communicate.</p></li>
+      <li data-c="sec"><h3>Linux</h3><p>Practical knowledge of commands and systems.</p></li>
+      <li data-c="dev"><h3>HTML and CSS</h3><p>Building and styling responsive web pages.</p></li>
+      <li data-c="dev"><h3>PHP and MySQL</h3><p>Server-side programming and database fundamentals.</p></li>
+      <li data-c="dev"><h3>Programming</h3><p>Coding, logical thinking and problem-solving.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="projects" class="wrap split">
+  <h2>Projects</h2>
+  <div class="projects" id="projectList"></div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2>Let’s learn and build together</h2>
+  <p class="muted">I welcome chances to collaborate on student projects and connect with people interested in technology.</p>
+  <div class="social" id="social"></div>
+</section>
+</main>
+<footer>© <span id="year"></span> Tarekegn Jiru</footer>
+<script src="script.js"></script>
+</body>
+</html>
