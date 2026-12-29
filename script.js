@@ -69,7 +69,7 @@ if (!calm) {
 $('#year').textContent = new Date().getFullYear();
 
 // Contact cards
-const sites = { email: ['Email','mailto:'], telegram: ['Telegram','https://t.me/'], instagram: ['Instagram','https://instagram.com/'], linkedin: ['LinkedIn','https://linkedin.com/in/'], facebook: ['Facebook','https://facebook.com/'], github: ['GitHub','https://github.com/'] };
+const sites = { email: ['Email','https://mail.google.com/mail/?view=cm&fs=1&to='], telegram: ['Telegram','https://t.me/'], instagram: ['Instagram','https://instagram.com/'], linkedin: ['LinkedIn','https://linkedin.com/in/'], facebook: ['Facebook','https://facebook.com/'], github: ['GitHub','https://github.com/'] };
 for (const [key, [name, base]] of Object.entries(sites)) {
   const value = CONTACT[key].trim();
   const card = document.createElement(value ? 'a' : 'div');
@@ -93,3 +93,14 @@ PROJECTS.forEach((p, i) => {
   if (p.link) Object.assign(add('a', 'View project'), { href: p.link, target: '_blank', rel: 'noopener noreferrer', className: 'view' });
   $('#projectList').append(box);
 });
+
+// Copy email button (works even without an email app)
+$('#copyMail').onclick = async e => {
+  const button = e.currentTarget;
+  try {
+    await navigator.clipboard.writeText(CONTACT.email);
+    button.textContent = 'Email copied ✓';
+  } catch {
+    button.textContent = CONTACT.email;
+  }
+};
